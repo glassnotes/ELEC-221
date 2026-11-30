@@ -27,3 +27,4 @@ Materials for previous versions of the course can be found in [Releases](https:/
 1. [2026-11-19] Modulation and communication systems
 1. [2026-11-24] Modulation and communication systems; introducing the Laplace transform
 1. [2026-11-26] The Laplace transform: properties and system analysis
+1. [2026-12-01] The Laplace transform and feedback systems; introducing the $z$-transform
