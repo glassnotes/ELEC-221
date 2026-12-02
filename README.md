@@ -20,3 +20,12 @@ Materials for previous versions of the course can be found in [Releases](https:/
 1. [2026-10-22] CT Fourier transform: convolution, multiplication; the magnitude-phase representation; step response
 1. [2026-10-27] Analysis of CT systems based on first- and second-order differential equations
 1. [2026-10-29] Analysis of CT systems based on differential equations
+1. [2026-11-03] The DT Fourier transform
+1. [2026-11-05] DT systems based on difference equations; the sampling theorem
+1. [2026-11-12] CT/DT conversion and sampling DT signals
+1. [2026-11-17] Sampling DT signals; amplitude modulation
+1. [2026-11-19] Modulation and communication systems
+1. [2026-11-24] Modulation and communication systems; introducing the Laplace transform
+1. [2026-11-26] The Laplace transform: properties and system analysis
+1. [2026-12-01] The Laplace transform and feedback systems; introducing the $z$-transform
+1. [2026-12-03] Feedback systems (with Laplace and z-transform)}
